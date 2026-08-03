@@ -6,7 +6,7 @@
 
 **Seu segundo cérebro em Markdown: local-first, rápido e 100% offline. Suas notas são seus arquivos, na sua máquina, pra sempre.**
 
-[![Status — À VENDA](https://img.shields.io/badge/status-%C3%80%20VENDA-a78bfa?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
+[![Status — À VENDA](https://img.shields.io/badge/status-%C3%80%20VENDA-e0a34e?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
 [![Plataformas](https://img.shields.io/badge/Windows%20%7C%20macOS-30d158?style=for-the-badge&logo=apple&logoColor=white)](https://paulocodex.com/comprar?product=quartzo)
 [![Comprar — R$ 150](https://img.shields.io/badge/Comprar%20%E2%80%94%20licen%C3%A7a%20vital%C3%ADcia-R%24%20150-30d158?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
 
@@ -22,11 +22,11 @@ Quartzo é um app de conhecimento pessoal (PKM) **local-first** no espírito do 
 
 - **Suas notas são seus arquivos.** Tudo vira `.md` de texto puro na *sua* pasta: nada de formato fechado, nada de banco proprietário. Abre no Quartzo hoje, no bloco de notas daqui a 10 anos.
 - **100% offline, sem conta.** Abre sem internet, salva sozinho no disco. Seus dados nunca saem da sua máquina a menos que *você* mande.
-- **Grafo, canvas e backlinks.** Veja como suas ideias se conectam numa rede neural 2D (cada pasta vira uma região colorida), desenhe no canvas infinito e navegue por tudo que aponta pra nota atual.
+- **Grafo, canvas e backlinks.** Veja suas ideias como um mapa de conhecimento — um núcleo com todas as notas e as pastas ao redor como domínios, ligados por feixes — desenhe no canvas infinito e navegue por tudo que aponta pra nota atual.
 - **Busca instantânea.** Encontre qualquer nota em milissegundos, mesmo com milhares de arquivos: indexação nativa em Rust.
 - **Editor de verdade.** CodeMirror 6 em três modos (edição / dividido / leitura), `[[wikilinks]]`, transclusão `![[nota]]`, tags, views dinâmicas (tabela / kanban / tarefas), Mermaid e KaTeX.
 - **Histórico de versões local.** Git nativo por baixo: volte no tempo sem depender de nuvem nenhuma.
-- **Claro e escuro, ambos de primeira.** Identidade cristalina: violeta `#A78BFA` com brilho ciano `#67E8F9`, sobre navy. Ambos os temas nascem prontos.
+- **Claro e escuro, ambos de primeira.** Identidade "Quartzo Fumê": grafite quente com um acento de ouro `#E0A34E` (sóbrio, premium, menos cansativo em sessão longa). Ambos os temas nascem prontos.
 - **Sync com Google Drive** *(Pro)* e **export DOCX / PDF / HTML** *(Pro)*: quando você quiser levar pra fora.
 - **Windows e macOS:** build universal (Intel + Apple Silicon).
 
