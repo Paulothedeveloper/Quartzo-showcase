@@ -7,7 +7,7 @@
 **Seu segundo cérebro em Markdown: local-first, rápido e 100% offline. Suas notas são seus arquivos, na sua máquina, pra sempre.**
 
 [![Status — À VENDA](https://img.shields.io/badge/status-%C3%80%20VENDA-e0a34e?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
-[![Plataformas](https://img.shields.io/badge/Windows%20%7C%20macOS-30d158?style=for-the-badge&logo=apple&logoColor=white)](https://paulocodex.com/comprar?product=quartzo)
+[![Plataformas](https://img.shields.io/badge/Windows-dispon%C3%ADvel%20%C2%B7%20macOS%20em%20breve-30d158?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
 [![Comprar — R$ 150](https://img.shields.io/badge/Comprar%20%E2%80%94%20licen%C3%A7a%20vital%C3%ADcia-R%24%20150-30d158?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
 
 </div>
@@ -29,7 +29,7 @@ Quartzo é um app de conhecimento pessoal (PKM) **local-first** no espírito do 
 - **Histórico de versões local.** Git nativo por baixo: volte no tempo sem depender de nuvem nenhuma.
 - **Claro e escuro, ambos de primeira.** Identidade "Quartzo Fumê": grafite quente com um acento de ouro `#E0A34E` (sóbrio, premium, menos cansativo em sessão longa). Ambos os temas nascem prontos.
 - **Sync com Google Drive** *(Pro)* e **export DOCX / PDF / HTML** *(Pro)*: quando você quiser levar pra fora.
-- **Windows e macOS:** build universal (Intel + Apple Silicon).
+- **Windows** disponível agora; **macOS** (Intel + Apple Silicon) em breve.
 
 <div align="center">
   <img src="assets/quartzo-editor.png" alt="Editor do Quartzo" width="49%" />
@@ -76,7 +76,7 @@ O Obsidian é ótimo, e o Quartzo compartilha a mesma alma local-first: **suas n
 
 ## Requisitos
 
-- **Windows 10 (build 1809+) ou Windows 11**, ou **macOS** (Intel ou Apple Silicon)
+- **Windows 10 (build 1809+) ou Windows 11.** Versão **macOS** (Intel ou Apple Silicon) em breve.
 - Sem GPU dedicada, sem internet obrigatória, sem conta
 
 ## 🥷 Mascote
