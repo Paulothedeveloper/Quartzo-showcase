@@ -6,9 +6,9 @@
 
 **Seu segundo cérebro em Markdown: local-first, rápido e 100% offline. Suas notas são seus arquivos, na sua máquina, pra sempre.**
 
-[![Status — À VENDA](https://img.shields.io/badge/status-%C3%80%20VENDA-e0a34e?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
+[![Status: À VENDA](https://img.shields.io/badge/status-%C3%80%20VENDA-e0a34e?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
 [![Plataformas](https://img.shields.io/badge/Windows-dispon%C3%ADvel%20%C2%B7%20macOS%20em%20breve-30d158?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
-[![Comprar — R$ 150](https://img.shields.io/badge/Comprar%20%E2%80%94%20licen%C3%A7a%20vital%C3%ADcia-R%24%20150-30d158?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
+[![Comprar: licença vitalícia R$ 150](https://img.shields.io/badge/Comprar%20licen%C3%A7a%20vital%C3%ADcia-R%24%20150-30d158?style=for-the-badge)](https://paulocodex.com/comprar?product=quartzo)
 
 </div>
 
@@ -22,7 +22,7 @@ Quartzo é um app de conhecimento pessoal (PKM) **local-first** no espírito do 
 
 - **Suas notas são seus arquivos.** Tudo vira `.md` de texto puro na *sua* pasta: nada de formato fechado, nada de banco proprietário. Abre no Quartzo hoje, no bloco de notas daqui a 10 anos.
 - **100% offline, sem conta.** Abre sem internet, salva sozinho no disco. Seus dados nunca saem da sua máquina a menos que *você* mande.
-- **Grafo, canvas e backlinks.** Veja suas ideias como um mapa de conhecimento — um núcleo com todas as notas e as pastas ao redor como domínios, ligados por feixes — desenhe no canvas infinito e navegue por tudo que aponta pra nota atual.
+- **Grafo, canvas e backlinks.** Veja suas ideias como um mapa de conhecimento: um núcleo com todas as notas e as pastas ao redor como domínios, ligados por feixes. Desenhe no canvas infinito e navegue por tudo que aponta pra nota atual.
 - **Busca instantânea.** Encontre qualquer nota em milissegundos, mesmo com milhares de arquivos: indexação nativa em Rust.
 - **Editor de verdade.** CodeMirror 6 em três modos (edição / dividido / leitura), `[[wikilinks]]`, transclusão `![[nota]]`, tags, views dinâmicas (tabela / kanban / tarefas), Mermaid e KaTeX.
 - **Absorver PDF (Aprendizados).** Jogue um PDF de estudo no app e ele vira uma nota organizada: cada página fica preservada como imagem fiel (foto, tabela, diagrama e layout intactos) mais o texto extraído para busca. Você escolhe o vault e a pasta de destino, acompanha o progresso ao vivo, e o PDF original fica guardado junto. Aguenta manuais grandes, de 100+ páginas.
