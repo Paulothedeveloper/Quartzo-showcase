@@ -26,6 +26,7 @@ Quartzo é um app de conhecimento pessoal (PKM) **local-first** no espírito do 
 - **Busca instantânea.** Encontre qualquer nota em milissegundos, mesmo com milhares de arquivos: indexação nativa em Rust.
 - **Editor de verdade.** CodeMirror 6 em três modos (edição / dividido / leitura), `[[wikilinks]]`, transclusão `![[nota]]`, tags, views dinâmicas (tabela / kanban / tarefas), Mermaid e KaTeX.
 - **Absorver PDF (Aprendizados).** Jogue um PDF de estudo no app e ele vira uma nota organizada: cada página fica preservada como imagem fiel (foto, tabela, diagrama e layout intactos) mais o texto extraído para busca. Você escolhe o vault e a pasta de destino, acompanha o progresso ao vivo, e o PDF original fica guardado junto. Aguenta manuais grandes, de 100+ páginas.
+- **Leitor de PDF embutido, tipo Adobe.** Abra qualquer PDF dentro do Quartzo, sem sair do app: selecionar e copiar texto, buscar dentro do PDF (com contagem e trechos destacados), painel de marcadores/índice do documento, contador de página preciso, ir para página, ajustar à largura ou à página, zoom e atalhos de teclado. Renderização sob demanda: manuais grandes rolam liso.
 - **Histórico de versões local.** Git nativo por baixo: volte no tempo sem depender de nuvem nenhuma.
 - **Claro e escuro, ambos de primeira.** Identidade "Quartzo Fumê": grafite quente com um acento de ouro `#E0A34E` (sóbrio, premium, menos cansativo em sessão longa). Ambos os temas nascem prontos.
 - **Sync com Google Drive** *(Pro)* e **export DOCX / PDF / HTML** *(Pro)*: quando você quiser levar pra fora.
@@ -38,6 +39,8 @@ Quartzo é um app de conhecimento pessoal (PKM) **local-first** no espírito do 
 
 <div align="center"><img src="assets/quartzo-absorb.png" alt="Absorver PDF: vira nota fiel no seu vault" width="820" style="border-radius:12px" /></div>
 
+<div align="center"><img src="assets/quartzo-pdf-reader.png" alt="Leitor de PDF embutido: selecionar texto, buscar com destaque e marcadores" width="820" style="border-radius:12px" /></div>
+
 ## Núcleo grátis, Pro perpétuo
 
 Quartzo é **open-core**: o núcleo é grátis pra sempre e o Pro é uma **compra única**.
@@ -46,6 +49,7 @@ Quartzo é **open-core**: o núcleo é grátis pra sempre e o Pro é uma **compr
 |---|:---:|:---:|
 | Editor Markdown (3 modos) | ✅ | ✅ |
 | Absorver PDF (páginas fiéis + texto) | ✅ | ✅ |
+| Leitor de PDF (selecionar texto, buscar, marcadores) | ✅ | ✅ |
 | Grafo · Canvas · Backlinks | ✅ | ✅ |
 | Busca instantânea offline | ✅ | ✅ |
 | `[[wikilinks]]` · tags · views · Mermaid · KaTeX | ✅ | ✅ |
