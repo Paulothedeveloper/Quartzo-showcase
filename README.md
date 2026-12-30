@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://paulothedeveloper.github.io/quartzo-app/"><img src="assets/banner-motion.gif" alt="Quartzo: Suas notas no seu PC" width="880" /></a>
+<a href="https://paulothedeveloper.github.io/Quartzo-showcase/"><img src="assets/banner-motion.gif" alt="Quartzo: Suas notas no seu PC" width="880" /></a>
 
-**[Ver a vitrine animada](https://paulothedeveloper.github.io/quartzo-app/)**
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/Quartzo-showcase/)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Suas notas ligadas, no seu computador**
 
-[Conhecer](https://paulocodex.com/quartzo) · [Baixar grátis](https://github.com/Paulothedeveloper/quartzo-app/releases/latest) · [Comprar o Pro, R$ 150](https://pay-engine.paulothedeveloper.workers.dev/checkout.html?product=quartzo)
+[Conhecer](https://paulocodex.com/quartzo) · [Baixar grátis](https://github.com/Paulothedeveloper/Quartzo-showcase/releases/latest) · [Comprar o Pro, R$ 150](https://pay-engine.paulothedeveloper.workers.dev/checkout.html?product=quartzo)
 
 <img src="assets/tela-1200.webp" alt="Tela inicial do Quartzo com as pastas à esquerda e o botão de criar um cofre de notas" width="880" />
 
