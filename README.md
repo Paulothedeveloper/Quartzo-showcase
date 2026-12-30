@@ -1,5 +1,13 @@
 <div align="center">
 
+<a href="https://paulothedeveloper.github.io/quartzo-app/"><img src="assets/banner-motion.gif" alt="Quartzo: Suas notas no seu PC" width="880" /></a>
+
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/quartzo-app/)**
+
+</div>
+
+<div align="center">
+
 <img src="assets/icone.png" alt="Quartzo" width="96" />
 
 # Quartzo
